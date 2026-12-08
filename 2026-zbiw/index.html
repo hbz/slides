@@ -672,10 +672,10 @@ nrw.de/dokumentencenter/produkte/lod/aktuell/pohl_ostrowski_2010_linked-data.pdf
 
 			<section data-state="fabian">
 				<h2>The Rise and Rise of JSON</h2>
-				<a href="https://trends.google.com/trends/explore?date=all&q=json%20api,xml%20api,sparql,rdf%20api"><img
+				<a href="https://trends.google.com/trends/explore?date=2006-12-07%202026-12-07&q=json,xml,rdf,sparql"><img
 						src="img/api-trends.png" width=800 /></a>
 				<p><small>Quelle: <a
-						href="https://trends.google.com/trends/explore?date=all&q=json%20api,xml%20api,sparql,rdf%20api">Google
+						href="https://trends.google.com/trends/explore?date=2006-12-07%202026-12-07&q=json,xml,rdf,sparql">Google
 						Trends</a>
 				</small></p>
 			</section>
@@ -698,9 +698,10 @@ nrw.de/dokumentencenter/produkte/lod/aktuell/pohl_ostrowski_2010_linked-data.pdf
 						<h1>cURL</h1>
 						<p><span class="fragment">Kommandozeilen-Tool zum Datentransfer mit URLs</span></p>
 						<p><span class="fragment"><a href="https://curl.haxx.se/download.html" target="_blank">https://curl.haxx.se/download.html</a></span></p>
+						<p><span class="fragment"><a href="https://terminal.lobid.org/" target="_blank">https://terminal.lobid.org/</a></span></p>
 						<p><span class="fragment"><a href="https://reqbin.com/curl" target="_blank">https://reqbin.com/curl</a></span></p>
 						<span class="fragment">
-							<pre><code class="bash">$ curl "https://lobid.org"</code></pre>
+							<pre><code class="bash">$ curl "https://lobid.org/organisations"</code></pre>
 						</span>
 					</section>
 
@@ -783,6 +784,7 @@ request(options, function (error, response, body) {
 				<h1>jq</h1>
 				<p><span class="fragment">Ein flexibles Kommandozeilen-Tool zur JSON-Verarbeitung</span></p>
 				<p><span class="fragment"><a href="https://stedolan.github.io/jq/" target="_blank">https://stedolan.github.io/jq/</a></span></p>
+				<p><span class="fragment"><a href="https://terminal.lobid.org/" target="_blank">https://terminal.lobid.org/</a></span></p>
 				<p><span class="fragment"><a href="https://jqplay.org/">https://jqplay.org/</a></span></p>
 				<span class="fragment">
 					<pre><code class="bash">$ jq --help</code></pre>
@@ -883,7 +885,8 @@ $ curl "https://lobid.org/organisations/DE-1a" | jq .mainEntityOfPage.dateModifi
   "name": "Adrian",
   "company": "hbz",
   "location": "Cologne, Germany",
-  "bio": "Metadata, RDF, vocabularies. Working at @hbz. "
+  "bio": "Open infrastructure & metadata management @hbz "
+  ...
 }
 				</code></pre>
 			</section>
@@ -923,11 +926,11 @@ $ curl "https://lobid.org/organisations/DE-1a" | jq .mainEntityOfPage.dateModifi
 }
 				</code></pre>
 				<span class="fragment"><pre><code class=nohighlight>
-&lt;https://github.com/users/acka47&gt; &lt;http://schema.org/location&gt; "Cologne, Germany" .
 &lt;https://github.com/users/acka47&gt; &lt;http://schema.org/name&gt; "Adrian" .
+&lt;https://github.com/users/acka47&gt; &lt;http://schema.org/location&gt; "Cologne, Germany" .
 				</code></pre>
 				<small>
-					<a href="https://json-ld.org/playground/#startTab=tab-nquads&json-ld=%7B%22%40id%22%3A%22https%3A%2F%2Fgithub.com%2Fusers%2Facka47%22%2C%22%40context%22%3A%22http%3A%2F%2Fschema.org%2F%22%2C%22name%22%3A%22Adrian%22%2C%22location%22%3A%22Cologne%2C%20Germany%22%7D">Andere RDF-Serialisierungen z.B. im JSON-LD Playground</a>
+					<a href="https://json-ld.org/playground/#startTab=tab-nquads&json-ld=%7B%22%40id%22%3A%22https%3A%2F%2Fgithub.com%2Fusers%2Facka47%22%2C%22%40context%22%3A%22http%3A%2F%2Fschema.org%2F%22%2C%22name%22%3A%22Adrian%22%2C%22location%22%3A%22Cologne%2C%20Germany%22%7D">Andere Serialisierungen z.B. im JSON-LD Playground</a>
 				</small>
 				</span>
 			</section>
@@ -989,7 +992,7 @@ $ curl "https://lobid.org/organisations/DE-1a" | jq .mainEntityOfPage.dateModifi
 							Suggest</a></span></p>
 				<p><span class="fragment"><a href="https://lobid.org/gnd/api#bulk_downloads">API für Bulk
 							Downloads</a></span></p>
-				<p><span class="fragment"><a href="https://lobid.org/gnd/reconcile/">Reconciliation Service API</a></span></p>
+				<p><span class="fragment"><a href="https://reconcile.gnd.network">Reconciliation Service API</a></span></p>
 			</section>
 
 			<section data-state="uebung">
@@ -1116,7 +1119,7 @@ _exists_:dateOfBirth
 			<section data-state="uebung">
 				<h1>Übung</h1>
 				<p><em>Suche nach allen Personen in der GND, die in Köln geboren wurden und in Düsseldorf gestorben sind</em></p>
-				<p><small><a href="index.html#/46">s. vorne, Rechercheoberfläche lobid-gnd</a> | <a href="http://blog.lobid.org/2018/07/06/lobid-gnd-queries.html">
+				<p><small>s. Bsp. vorige Folie | <a href="http://blog.lobid.org/2018/07/06/lobid-gnd-queries.html">
 						lobid-gnd: Formulierung komplexer Suchanfragen</a></small></p>
 			</section>
 
@@ -1269,9 +1272,9 @@ AND describedBy.sourceOrganization.id:
 			</section>
 
 			<section data-state="fabian">
-				<h2>Wofür ist OpenRefine (noch) nicht?</h2>
-				<p><span class="fragment">Bisher nicht geeignet für große Dateien, aber eine neue <a href="https://vimeo.com/568913971">Architektur für größere Datenmengen ist fast fertig</a></span></p>
-				<p><span class="fragment">Automatisierung ohne UI nicht mit Bordmitteln, aber mit Zusatztool möglich: <a href="https://github.com/opencultureconsulting/openrefine-batch">openrefine-batch</a></span></p>
+				<h2>Wofür ist OpenRefine nicht?</h2>
+				<p><span class="fragment">Bisher nicht geeignet für große Dateien, aber eine neue <a href="https://vimeo.com/568913971">Architektur für größere Datenmengen ist verfügbar</a></span></p>
+				<p><span class="fragment">Automatisierung ohne UI mit Zusatztool möglich, wird aber <a href="https://github.com/opencultureconsulting/openrefine-batch">nicht mehr aktiv gepflegt: openrefine-batch</a></span></p>
 			</section>
 
 			<section data-state="fabian">
@@ -1342,7 +1345,7 @@ Jemand;;
 				<h1>Abgleich / Reconciliation</h1>
 				<p><a href="http://openrefine.labs.lobid.org/">openrefine.labs.lobid.org</a> | <a href="http://localhost:3333/">localhost:3333</a></p>
 				<pre><code class=nohighlight>
-https://lobid.org/gnd/reconcile
+https://reconcile.gnd.network
 				</code></pre>
 				<p><small>(Auf openrefine.labs.lobid.org muss der Dienst nicht ergänzt werden)</small></p>
 			</section>
@@ -1561,7 +1564,7 @@ id,name
 
 			<section data-state="fabian">
 				<img src="img/openrefine-improve-affiliations-1_2.png" width=800 style="border: none; box-shadow: none;" />
-				<p>Ein erstes Ergebnis: <p>ca. 60% automatisch abgeglichen</p>
+				<p>Ein erstes Ergebnis: <p>ca. 50&ndash;60% automatisch abgeglichen</p>
 			</section>
 
 			<section data-state="uebung">
@@ -1589,7 +1592,9 @@ id,name
 
 			<section data-state="uebung">
 				<p>Wie finden wir die GND-Nummern? z.B. SPD:</p>
-				<img src="img/openrefine-improve-affiliations-1_4.png" width=800 style="border: none; box-shadow: none;" />
+				<a href="https://lobid.org/gnd/search?q=sozialdemokratische%20partei%20deutschlands&size=10&from=0&filter=%2B(gndSubjectCategory.id:%22https://d-nb.info/standards/vocab/gnd/gnd-sc%238.2b%22)">
+					<img src="img/openrefine-improve-affiliations-1_4.png" width=800 style="border: none; box-shadow: none;" />
+				</a>
 			</section>
 
 			<section data-state="uebung">
@@ -1739,7 +1744,7 @@ id,name
 
 			<section data-state="fabian">
 				<img src="img/openrefine-improve-affiliations-4.png" width=800 style="border: none; box-shadow: none;" />
-				<p>Zwischenergebnis: ca. 70% automatisch abgeglichen</p>
+				<p>Zwischenergebnis: ca. 60&ndash;70% automatisch abgeglichen</p>
 			</section>
 
 			<section data-state="fabian">
@@ -1776,13 +1781,13 @@ id,name
 
 			<section data-state="fabian">
 				<img src="img/openrefine-improve-occupations-3.png" width=800 style="border: none; box-shadow: none;" />
-				<p>ca. 80% automatisch abgeglichen</p>
+				<p>ca. 70&ndash;80% automatisch abgeglichen</p>
 			</section>
 
 			<section data-state="fabian">
 				<h1>Export und mehr</h1>
 				<p><span class="fragment"><a href="https://slides.lobid.org/2021-kim-reconcile/#/99">Fertige Daten können flexibel exportiert werden</a></span></p>
-				<p><span class="fragment"><a href="https://lobid.org/gnd/reconcile">https://lobid.org/gnd/reconcile</a></span></p>
+				<p><span class="fragment"><a href="https://reconcile.gnd.network">https://reconcile.gnd.network</a></span></p>
 			</section>
 
 			<section data-state="alle">
